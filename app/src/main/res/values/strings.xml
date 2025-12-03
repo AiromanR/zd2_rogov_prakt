@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">zd2_rogov_prakt</string>
+    <string name="login">Войти</string>
+    <string name="email">E-mail</string>
+    <string name="email_help">you@example.com</string>
+    <string name="password">Пароль</string>
+    <string name="password_help">Ваш пароль</string>
+    <string name="chat">Обсуждения</string>
+    <string name="likes">Избранное</string>
+</resources>
